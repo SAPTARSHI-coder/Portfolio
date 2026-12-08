@@ -19,15 +19,13 @@ document.addEventListener('DOMContentLoaded', () => {
     JS injects nodes around to form concentric orbits around the user's profile picture.
     */
     const allIcons = [
-        "c.png", "cpp.png", "c-sharp.png", "python.png", "java.png", "js.png", 
-        "typescript.png", "go.png", "rust.png", "ruby.png", "php.png", "r-project.png", 
-        "dart.png", "kotlin.png", "html.png", "css.png", "bootstrap.png", "Tailwind_CSS.png", 
-        "react.png", "vuejs.png", "angular.png", "nextjs.png", "nuxtjs.png", "vite.png", 
-        "jQuery.png", "ejs.png", "node.png", "express.png", "django.png", "flask.png", 
-        "spring-boot.png", ".net-framework.png", "mysql.png", "postgresql.png", "mongodb.png", 
-        "supabase.png", "firebase.png", "flutter.png", "docker.png", "kubernetes.png", 
-        "amazon-aws.png", "azure.png", "google-cloud.png", "cloudflare.png", "tensorflow.png", 
-        "pytorch.png", "anaconda.png"
+        "python.png", "c.png", "cpp.png", "java.png", "js.png",
+        "typescript.png", "dart.png", "latex.png", "html.png", "css.png",
+        "Tailwind_CSS.png", "react.png", "nextjs.png", "vite.png", "flutter.png",
+        "fastapi.png", "flask.png", "node.png", "express.png", "postgresql.png",
+        "mongodb.png", "redis.png", "supabase.png", "github-actions.png", "docker.png",
+        "linux.png", "cloudflare.png", "amazon-aws.png", "pytorch.png", "scikit-learn.png",
+        "xgboost.png", "pandas.png", "ollama.png", "gee.png"
     ];
 
     function getGlowColor(imgName) {
@@ -230,13 +228,13 @@ document.addEventListener('DOMContentLoaded', () => {
     
     if (typingSpan) {
         const phrases = [
-            "AI & ML Researcher @ Urban Air Quality",
+            "Research Intern @ IISc Bengaluru (DESE / ZEN Lab)",
+            "AI & ML Researcher · 5 Sole-Authored Papers (4 DOIs)",
             "Lead Open Source Maintainer (EaseMotion CSS)",
-            "Ranked #3 Top Private Committer in India",
-            "Healthcare AI, Asthma & Neurotech Research",
-            "Engineering Scalable Full-Stack Systems",
-            "PyTorch LSTMs & Spatiotemporal Modeling",
-            "Building High-Performance Software Architectures"
+            "Ranked #2 Committer in India (Committers.top)",
+            "Semantic Comms, Traffic Knowledge Graphs & Edge AI",
+            "Engineering Scalable Full-Stack & Cloud Systems",
+            "PyTorch, Scikit-Learn, FastAPI & Spatial GeoAI"
         ];
         
         let phraseIndex = 0;
@@ -352,6 +350,9 @@ document.addEventListener('DOMContentLoaded', () => {
     ----------------------------------------------------------------------------
     */
     const skillLevelConfig = {
+        'Core': { color: 'bg-cyan-500', width: '82%', opacityClass: 'skill-advanced' },
+        'Proficient': { color: 'bg-violet-500', width: '74%', opacityClass: 'skill-intermediate' },
+        'Working': { color: 'bg-slate-600', width: '62%', opacityClass: 'skill-beginner' },
         'Advanced': { color: 'bg-cyan-500', width: '100%', opacityClass: 'skill-advanced' },
         'Intermediate': { color: 'bg-violet-500', width: '65%', opacityClass: 'skill-intermediate' },
         'Beginner': { color: 'bg-slate-700', width: '35%', opacityClass: 'skill-beginner' }
@@ -365,7 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Map any old 'Familiar' levels to 'Beginner'
         if (level === 'Familiar') level = 'Beginner';
 
-        const config = skillLevelConfig[level] || skillLevelConfig['Beginner'];
+        const config = skillLevelConfig[level] || skillLevelConfig['Working'];
         
         row.innerHTML = `
             <div class="flex justify-between items-end mb-1.5 ${config.opacityClass}">
